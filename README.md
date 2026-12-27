@@ -2,13 +2,13 @@
 
 An end-to-end e-commerce analytics project focused on sales performance, customer intelligence, customer segmentation, retention analysis and product profitability using SQL Server, Python and Power BI.
 
-The project transforms raw e-commerce data into actionable business insights through data exploration, data quality assessment, analytical SQL queries, machine learning and interactive business intelligence dashboards.
+This project transforms raw e-commerce data into actionable business insights through data exploration, data quality assessment, analytical SQL queries, machine learning and interactive business intelligence dashboards.
 
 ---
 
 ## Project Overview
 
-E-commerce businesses generate large volumes of transactional and customer data. However, converting this information into meaningful business decisions requires structured data preparation, analytical techniques and effective reporting.
+E-commerce businesses generate large volumes of transactional and customer data. Converting this information into meaningful business decisions requires structured data preparation, analytical techniques and effective reporting.
 
 This project explores an e-commerce business dataset to understand sales performance, customer purchasing behaviour, customer retention, product profitability and discount effectiveness.
 
@@ -62,13 +62,17 @@ techsquare-ecommerce-analytics/
 │   └── README.md
 │
 ├── 04_Power_BI/
-│   └── Power BI Dashboard (.pbix)
+│   └── Power BI Dashboard.pbix
 │
 ├── 05_Python/
 │   ├── customer segment.xlsx
 │   └── ML model.ipynb
 │
 ├── 06_Dashboard_Previews/
+│   ├── Executive_Summary.png
+│   ├── Customer_Intelligence.png
+│   ├── Customer_Retention.png
+│   ├── Product_Profitability.png
 │   └── square dashboard preview.pdf
 │
 ├── 07_Business_Insights/
@@ -80,21 +84,35 @@ techsquare-ecommerce-analytics/
 
 ---
 
-## Dashboard Overview
+## Power BI Dashboard Preview
 
-The Power BI report contains four analytical pages:
+The Power BI report consists of four analytical pages designed to provide insights into different aspects of e-commerce business performance.
 
 ### 1. Executive Summary
-Provides an overview of the overall e-commerce business performance, including revenue, profit, sales volume and key performance indicators.
+
+Provides an overview of overall business performance, including revenue, profit, sales volume and key performance indicators.
+
+![Executive Summary](06_Dashboard_Previews/Executive_Summary.png)
 
 ### 2. Customer Intelligence
+
 Examines customer value, purchasing behaviour and customer-level performance.
 
+![Customer Intelligence](06_Dashboard_Previews/Customer_Intelligence.png)
+
 ### 3. Customer Retention & Cohort Analysis
+
 Explores repeat purchasing behaviour, customer retention and cohort-based purchasing patterns.
 
+![Customer Retention](06_Dashboard_Previews/Customer_Retention.png)
+
 ### 4. Product & Discount Profitability
+
 Evaluates product performance, profitability and the impact of discounts on business outcomes.
+
+![Product Profitability](06_Dashboard_Previews/Product_Profitability.png)
+
+**Full dashboard preview:** Available as a PDF in `06_Dashboard_Previews/`.
 
 ---
 
@@ -116,14 +134,14 @@ The following metrics represent the reported results from the completed analysis
 | Total Units Sold | 8,307 |
 | Total Discounts | 15.90 Million |
 
-**Additional Customer Intelligence Metrics**
+### Additional Customer Intelligence Metrics
 
 | Metric | Result |
 |---|---:|
 | Average Customer Revenue | 1.28 Million |
 | Average Orders per Customer | 1.38 |
 
-*Note: Average Order Value and Average Customer Revenue are different measures. The values above are reported from their respective dashboard pages.*
+*Note: Average Order Value and Average Customer Revenue are different measures reported on their respective dashboard pages.*
 
 ---
 
@@ -133,7 +151,7 @@ SQL Server was used as the foundation for data exploration, data preparation and
 
 Key activities included:
 
-- Exploring the customer, order and payment datasets.
+- Exploring customer, order and payment datasets.
 - Performing data quality checks.
 - Examining data consistency and identifying potential issues.
 - Preparing consolidated analytical data.
@@ -181,8 +199,6 @@ The customer population used in dashboard analysis differs from the raw distinct
 
 ## Business Value
 
-The analysis provides several areas of business value:
-
 **Sales Performance**
 - Evaluates revenue generation and overall sales performance.
 - Provides visibility into discounted and non-discounted revenue.
@@ -207,8 +223,6 @@ The analysis provides several areas of business value:
 
 ## Reproduction Workflow
 
-The project follows this general analytical workflow:
-
 1. Load the source datasets into the `DB_E_COMMERCE` SQL Server database.
 2. Perform SQL-based data exploration and quality checks.
 3. Prepare the consolidated `dbo.ECOMMERCE_SALES_DATA` analytical table through the ETL process.
@@ -222,7 +236,7 @@ The project follows this general analytical workflow:
 
 ## Project Documentation
 
-Additional documentation is available in the repository:
+Additional documentation is available in the repository.
 
 **01_Project_Documentation**
 - Project Overview
@@ -243,7 +257,7 @@ These documents provide further details about the analytical approach, data stru
 - K-Means cluster IDs are arbitrary and require interpretation through cluster profiles.
 - Profit calculations assume COGS is a per-unit cost and multiply it by quantity.
 - The source currency should be verified before assigning a currency symbol to financial metrics.
-- Dashboard customer analysis uses valid records, which explains the difference between raw distinct customers and the valid customer population.
+- Dashboard customer analysis uses valid records, explaining the difference between raw distinct customers and the valid customer population.
 
 ---
 
@@ -251,7 +265,7 @@ These documents provide further details about the analytical approach, data stru
 
 This project was developed as part of a data analytics learning and portfolio initiative.
 
-The original project reference and learning resources should be credited to their respective creators. The project implementation, analytical documentation and portfolio presentation are organised in this repository.
+Credit to the original project reference and learning resources should be given to their respective creators. The project implementation, analytical documentation and portfolio presentation are organised in this repository.
 
 ---
 
